@@ -110,7 +110,7 @@ These contributions are distributed amongst 88 repos.
 
 **🐱 My GitHub Data**
 
-> 📦 2,202,592 kB Used in GitHub's Storage
+> 📦 2,202,598 kB Used in GitHub's Storage
  >
 > 🏆 3,836 Contributions in the Year 2026
  >
@@ -120,7 +120,7 @@ These contributions are distributed amongst 88 repos.
 >
 > 🔑 44 Private Repositories
  >
-> 🧮 Repo Scan Mode: Incremental
+> 🧮 Repo Scan Mode: Full
  >
 > 🗓️ Repo Stats Last Full Refresh: 2026-11-01T09:58:31Z
  >
@@ -176,6 +176,6 @@ HCL                              11 repos         ██░░░░░░░░
 
 ![Lines of Code chart](https://raw.githubusercontent.com/scornejob/scornejob/master/assets/bar_graph.png)
 
- Last Updated on 05/12/2026 09:58:47 UTC
+ Last Updated on 06/12/2026 11:13:15 UTC
 
 <!--END_SECTION:waka-->
