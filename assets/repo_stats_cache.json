@@ -609,7 +609,7 @@
       "owner": "atlanticventures",
       "primaryLanguage": "Python",
       "total_loc": 76298,
-      "updated_at": "2026-12-08T12:32:23Z"
+      "updated_at": "2026-12-11T17:17:52Z"
     },
     "atlanticventures/bumerang": {
       "committed_dates": [
@@ -11088,7 +11088,7 @@
       "owner": "atlanticventures",
       "primaryLanguage": "TypeScript",
       "total_loc": 426802,
-      "updated_at": "2026-12-10T16:06:32Z"
+      "updated_at": "2026-12-11T17:17:52Z"
     },
     "atlanticventures/shiftmove-infra": {
       "committed_dates": [
@@ -58077,7 +58077,7 @@
       "owner": "avrios",
       "primaryLanguage": "TypeScript",
       "total_loc": 4541,
-      "updated_at": "2026-12-10T16:06:32Z"
+      "updated_at": "2026-12-11T17:17:52Z"
     },
     "avrios/checkstyle": {
       "committed_dates": [
@@ -58146,30 +58146,8 @@
         "2026-10-05T12:53:41Z",
         "2026-10-05T12:48:39Z",
         "2026-10-05T12:48:39Z",
+        "2026-12-11T09:38:35Z",
         "2026-12-10T13:20:56Z",
-        "2026-12-02T08:34:35Z",
-        "2026-11-27T13:31:28Z",
-        "2026-11-26T14:37:00Z",
-        "2026-11-25T09:49:56Z",
-        "2026-12-02T08:34:35Z",
-        "2026-11-27T13:31:28Z",
-        "2026-11-26T14:37:00Z",
-        "2026-11-25T09:49:56Z",
-        "2026-12-10T13:22:01Z",
-        "2026-12-10T13:20:56Z",
-        "2026-12-10T13:19:53Z",
-        "2026-12-09T14:39:01Z",
-        "2026-12-09T14:37:49Z",
-        "2026-12-09T13:28:36Z",
-        "2026-12-09T13:12:08Z",
-        "2026-12-09T12:59:19Z",
-        "2026-12-09T12:54:54Z",
-        "2026-12-09T12:47:42Z",
-        "2026-12-09T12:43:14Z",
-        "2026-12-09T12:39:19Z",
-        "2026-12-09T12:38:38Z",
-        "2026-12-09T12:32:41Z",
-        "2026-12-09T12:28:11Z",
         "2026-12-02T08:34:35Z",
         "2026-11-27T13:31:28Z",
         "2026-11-26T14:37:00Z",
@@ -58178,8 +58156,8 @@
       "name": "cli",
       "owner": "avrios",
       "primaryLanguage": "Go",
-      "total_loc": 22791,
-      "updated_at": "2026-12-10T16:06:32Z"
+      "total_loc": 12331,
+      "updated_at": "2026-12-11T17:17:36Z"
     },
     "avrios/code-build-image": {
       "committed_dates": [
@@ -63079,7 +63057,7 @@
       "owner": "embedx-io",
       "primaryLanguage": "JavaScript",
       "total_loc": 1671335,
-      "updated_at": "2026-12-10T16:06:32Z"
+      "updated_at": "2026-12-11T17:17:52Z"
     },
     "embedx-io/embedx-io": {
       "committed_dates": [
@@ -65294,12 +65272,12 @@
       "committed_dates": [
         "2026-11-27T10:22:31Z",
         "2026-11-27T10:22:31Z",
-        "2026-11-27T10:22:31Z",
         "2026-11-19T10:33:51Z",
         "2026-11-16T13:00:55Z",
         "2026-11-16T13:00:55Z",
         "2026-11-16T11:17:57Z",
         "2026-11-13T11:07:14Z",
+        "2026-11-27T10:22:31Z",
         "2026-11-27T10:22:31Z",
         "2026-11-27T10:22:31Z",
         "2026-11-27T10:22:31Z",
@@ -65346,14 +65324,13 @@
         "2026-11-25T10:58:13Z",
         "2026-11-25T10:58:13Z",
         "2026-11-25T10:52:51Z",
-        "2026-11-25T08:32:30Z",
-        "2026-11-27T10:22:31Z"
+        "2026-11-25T08:32:30Z"
       ],
       "name": "vimcar-agents",
       "owner": "ocean-shiftmove",
       "primaryLanguage": "Python",
-      "total_loc": 172771,
-      "updated_at": "2026-12-10T16:06:32Z"
+      "total_loc": 159537,
+      "updated_at": "2026-12-11T17:17:54Z"
     },
     "rerdavies/pipedal": {
       "committed_dates": [],
@@ -65955,6 +65932,28 @@
       "total_loc": 3862,
       "updated_at": "2026-11-01T09:52:36Z"
     },
+    "scornejob/embedx-iso27001-certification": {
+      "committed_dates": [
+        "2026-12-10T20:28:39Z",
+        "2026-12-10T20:24:33Z",
+        "2026-12-10T20:24:13Z",
+        "2026-12-10T20:17:56Z",
+        "2026-12-10T20:14:23Z",
+        "2026-12-10T20:14:10Z",
+        "2026-12-10T20:11:27Z",
+        "2026-12-10T20:10:11Z",
+        "2026-12-10T20:08:30Z",
+        "2026-12-10T19:57:12Z",
+        "2026-12-10T19:53:34Z",
+        "2026-12-10T19:48:38Z",
+        "2026-12-10T10:19:31Z"
+      ],
+      "name": "embedx-iso27001-certification",
+      "owner": "scornejob",
+      "primaryLanguage": null,
+      "total_loc": 841,
+      "updated_at": "2026-12-11T17:17:34Z"
+    },
     "scornejob/expense-tracker-ai": {
       "committed_dates": [
         "2026-07-16T13:06:28Z",
@@ -66020,6 +66019,7 @@
     },
     "scornejob/github-cv-preparator": {
       "committed_dates": [
+        "2026-12-11T11:50:45Z",
         "2026-12-02T19:13:31Z",
         "2026-11-11T11:58:05Z",
         "2026-10-20T19:29:54Z",
@@ -66068,8 +66068,8 @@
       "name": "github-cv-preparator",
       "owner": "scornejob",
       "primaryLanguage": "Python",
-      "total_loc": 1142,
-      "updated_at": "2026-12-02T23:30:29Z"
+      "total_loc": 1145,
+      "updated_at": "2026-12-11T17:17:52Z"
     },
     "scornejob/google-scripts": {
       "committed_dates": [
@@ -67145,7 +67145,7 @@
       "updated_at": "2026-11-01T09:52:40Z"
     }
   },
-  "updated_at": "2026-12-10T16:06:32Z",
+  "updated_at": "2026-12-11T17:17:54Z",
   "username": "scornejob",
   "version": 1
 }
