@@ -87,7 +87,7 @@ I've opened 14 issues throughout this time.
 
 Also, I've contributed with 18 pull requests.
 
-I've made 1925 commits.
+I've made 1929 commits.
 
 These contributions are distributed amongst 88 repos.
 
@@ -106,11 +106,11 @@ These contributions are distributed amongst 88 repos.
 
 ![Profile Views](http://img.shields.io/badge/Profile%20Views-19-blue?style=flat)
 
-![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-37.71%20million%20lines%20of%20code%20in%2055%2C989%20commits-blue?style=flat)
+![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-41.67%20million%20lines%20of%20code%20in%2060%2C933%20commits-blue?style=flat)
 
 **🐱 My GitHub Data**
 
-> 📦 2,202,262 kB Used in GitHub's Storage
+> 📦 2,202,266 kB Used in GitHub's Storage
  >
 > 🏆 3,896 Contributions in the Year 2026
  >
@@ -120,31 +120,31 @@ These contributions are distributed amongst 88 repos.
 >
 > 🔑 45 Private Repositories
  >
-> 🧮 Repo Scan Mode: Incremental
+> 🧮 Repo Scan Mode: Full
  >
-> 🗓️ Repo Stats Last Full Refresh: 2026-11-01T09:58:31Z
+> 🗓️ Repo Stats Last Full Refresh: 2026-12-20T08:58:49Z
  >
-> 🔄 Repo Stats Cache Updated: 2026-12-19T07:09:35Z
+> 🔄 Repo Stats Cache Updated: 2026-12-20T08:58:49Z
 
 **I'm an Early 🐤**
 
 ```text
-🌞 Morning                    24,449 commits       ███████████░░░░░░░░░░░░░░   43.67 % 
-🌆 Daytime                    28,148 commits       █████████████░░░░░░░░░░░░   50.27 % 
-🌃 Evening                     1,912 commits       █░░░░░░░░░░░░░░░░░░░░░░░░   03.41 % 
-🌙 Night                       1,480 commits       █░░░░░░░░░░░░░░░░░░░░░░░░   02.64 % 
+🌞 Morning                    26,804 commits       ███████████░░░░░░░░░░░░░░   43.99 % 
+🌆 Daytime                    30,648 commits       █████████████░░░░░░░░░░░░   50.30 % 
+🌃 Evening                     1,996 commits       █░░░░░░░░░░░░░░░░░░░░░░░░   03.28 % 
+🌙 Night                       1,485 commits       █░░░░░░░░░░░░░░░░░░░░░░░░   02.44 % 
 ```
 
 📅 **I'm Most Productive on Wednesday**
 
 ```text
-Monday                       10,096 commits       █████░░░░░░░░░░░░░░░░░░░░   18.03 % 
-Tuesday                      12,581 commits       ██████░░░░░░░░░░░░░░░░░░░   22.47 % 
-Wednesday                    15,120 commits       ███████░░░░░░░░░░░░░░░░░░   27.01 % 
-Thursday                      9,108 commits       ████░░░░░░░░░░░░░░░░░░░░░   16.27 % 
-Friday                        8,485 commits       ████░░░░░░░░░░░░░░░░░░░░░   15.15 % 
-Saturday                        146 commits       ░░░░░░░░░░░░░░░░░░░░░░░░░   00.26 % 
-Sunday                          453 commits       ░░░░░░░░░░░░░░░░░░░░░░░░░   00.81 % 
+Monday                       11,069 commits       █████░░░░░░░░░░░░░░░░░░░░   18.17 % 
+Tuesday                      13,516 commits       ██████░░░░░░░░░░░░░░░░░░░   22.18 % 
+Wednesday                    16,561 commits       ███████░░░░░░░░░░░░░░░░░░   27.18 % 
+Thursday                     10,172 commits       ████░░░░░░░░░░░░░░░░░░░░░   16.69 % 
+Friday                        9,014 commits       ████░░░░░░░░░░░░░░░░░░░░░   14.79 % 
+Saturday                        148 commits       ░░░░░░░░░░░░░░░░░░░░░░░░░   00.24 % 
+Sunday                          453 commits       ░░░░░░░░░░░░░░░░░░░░░░░░░   00.74 % 
 ```
 
 📊 **This Week I Spent My Time On**
@@ -165,17 +165,17 @@ No language activity found for the selected period.
 **I Mostly Code in Python**
 
 ```text
-Python                           49 repos         ███████░░░░░░░░░░░░░░░░░░   28.32 % 
-TypeScript                       39 repos         ██████░░░░░░░░░░░░░░░░░░░   22.54 % 
-Java                             27 repos         ████░░░░░░░░░░░░░░░░░░░░░   15.61 % 
-Shell                            13 repos         ██░░░░░░░░░░░░░░░░░░░░░░░   07.51 % 
-JavaScript                       11 repos         ██░░░░░░░░░░░░░░░░░░░░░░░   06.36 % 
+Python                           48 repos         ███████░░░░░░░░░░░░░░░░░░   28.57 % 
+TypeScript                       39 repos         ██████░░░░░░░░░░░░░░░░░░░   23.21 % 
+Java                             25 repos         ████░░░░░░░░░░░░░░░░░░░░░   14.88 % 
+Shell                            13 repos         ██░░░░░░░░░░░░░░░░░░░░░░░   07.74 % 
+HCL                              11 repos         ██░░░░░░░░░░░░░░░░░░░░░░░   06.55 % 
 ```
 
 **Timeline**
 
 ![Lines of Code chart](https://raw.githubusercontent.com/scornejob/scornejob/master/assets/bar_graph.png)
 
- Last Updated on 19/12/2026 07:09:37 UTC
+ Last Updated on 20/12/2026 08:58:50 UTC
 
 <!--END_SECTION:waka-->
