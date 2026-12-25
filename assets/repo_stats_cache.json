@@ -56669,6 +56669,7 @@
     },
     "embedx-io/embedx-agent": {
       "committed_dates": [
+        "2026-12-24T10:59:13Z",
         "2026-12-22T16:10:47Z",
         "2026-12-22T16:10:08Z",
         "2026-12-22T15:58:55Z",
@@ -57036,8 +57037,8 @@
       "name": "embedx-agent",
       "owner": "embedx-io",
       "primaryLanguage": "JavaScript",
-      "total_loc": 284118,
-      "updated_at": "2026-12-23T07:59:07Z"
+      "total_loc": 284168,
+      "updated_at": "2026-12-25T08:16:34Z"
     },
     "embedx-io/embedx-io": {
       "committed_dates": [
@@ -61395,7 +61396,7 @@
       "updated_at": "2026-12-20T08:51:09Z"
     }
   },
-  "updated_at": "2026-12-24T07:59:25Z",
+  "updated_at": "2026-12-25T08:16:34Z",
   "username": "scornejob",
   "version": 1
 }
