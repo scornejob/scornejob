@@ -56889,6 +56889,14 @@
     },
     "embedx-io/aws-sso-automation": {
       "committed_dates": [
+        "2026-12-27T12:57:17Z",
+        "2026-12-27T10:58:20Z",
+        "2026-12-27T10:54:39Z",
+        "2026-12-27T10:50:16Z",
+        "2026-12-27T10:43:31Z",
+        "2026-12-27T10:26:12Z",
+        "2026-12-27T10:10:21Z",
+        "2026-12-27T09:58:08Z",
         "2026-12-26T13:33:17Z",
         "2026-12-22T22:12:04Z",
         "2026-12-22T22:08:50Z",
@@ -56949,8 +56957,8 @@
       "name": "aws-sso-automation",
       "owner": "embedx-io",
       "primaryLanguage": "Python",
-      "total_loc": 8630,
-      "updated_at": "2026-12-27T09:44:19Z"
+      "total_loc": 8824,
+      "updated_at": "2026-12-28T08:57:44Z"
     },
     "embedx-io/azure-embedx": {
       "committed_dates": [
@@ -57635,6 +57643,7 @@
     },
     "embedx-io/infra-base": {
       "committed_dates": [
+        "2026-12-27T10:31:20Z",
         "2026-12-26T19:08:22Z",
         "2026-12-26T17:22:22Z",
         "2026-12-26T17:21:01Z",
@@ -57663,11 +57672,16 @@
       "name": "infra-base",
       "owner": "embedx-io",
       "primaryLanguage": "HCL",
-      "total_loc": 4676,
-      "updated_at": "2026-12-27T09:44:19Z"
+      "total_loc": 4752,
+      "updated_at": "2026-12-28T08:57:47Z"
     },
     "embedx-io/infra-bootstrap": {
       "committed_dates": [
+        "2026-12-27T10:34:11Z",
+        "2026-12-27T10:17:27Z",
+        "2026-12-27T10:12:44Z",
+        "2026-12-27T10:10:43Z",
+        "2026-12-27T10:02:56Z",
         "2026-12-26T20:59:52Z",
         "2026-12-26T20:52:57Z",
         "2026-12-26T20:36:03Z",
@@ -57890,8 +57904,8 @@
       "name": "infra-bootstrap",
       "owner": "embedx-io",
       "primaryLanguage": "HCL",
-      "total_loc": 16692,
-      "updated_at": "2026-12-27T09:44:19Z"
+      "total_loc": 16767,
+      "updated_at": "2026-12-28T08:57:47Z"
     },
     "embedx-io/infra-route53": {
       "committed_dates": [
@@ -61823,7 +61837,7 @@
       "updated_at": "2026-12-27T09:38:05Z"
     }
   },
-  "updated_at": "2026-12-27T09:44:19Z",
+  "updated_at": "2026-12-28T08:57:47Z",
   "username": "scornejob",
   "version": 1
 }
